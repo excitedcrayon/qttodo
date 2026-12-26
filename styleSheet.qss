@@ -1,0 +1,70 @@
+QMainWindow{
+    background-color: #eee;
+    font-size: 14px;
+}
+
+QMainWindow *{
+    font-size: 15px;
+}
+
+QLabel{
+    font-weight: 500;
+    color: #000;
+}
+
+QLineEdit{
+    outline: none;
+    border: 1px solid #ccc;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 5px;
+    color: #000;
+    background: #fff;
+    opacity: 0.5;
+}
+
+QPushButton{
+    margin: 2px 5px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    opacity: 0.8;
+}
+QPushButton:hover{
+    margin: 0;
+    opacity: 1;
+}
+QPushButton#taskAddButton:hover,
+QPushButton#taskDeleteButton:hover{
+    color: #eee;
+    background-color: #222;
+}
+
+QPushButton#taskAddButton{
+    background: #00b4d8;
+}
+QPushButton#taskDeleteButton{
+    background: #ff1919;
+}
+QTableWidget{
+    background: #fff;
+}
+QTableWidget::item{
+    color: #000;
+    background: #eee;
+}
+QMessageBox,
+QInputDialog{
+    background-color: #eee;
+}
+QMessageBox QPushButton,
+QInputDialog QPushButton{
+    color: #000;
+    background: #fff;
+    margin: 2px;
+    width: 100px;
+    height: 30px;
+}
